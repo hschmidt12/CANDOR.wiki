@@ -1,5 +1,40 @@
 # CANDOR Meeting Notes
 
+## 11/03/23
+**Meeting goal:** Talk about annotations that Nick's team has been working on, talk about some common questions with annotations, and create a plan for next steps.
+
+### Discussion:
+* In the context of the CANDOR conversations, there is a lot in the NLP space that we can apply, but what are some things we can examine about the flow of conversations that isn't obviously quantifiable. 
+* Annotations might give us better granularity and give us information to potentially train a model to apply to the conversation transcripts.
+* Previous discussions between Robert, Nick, and Lily have questioned how people forage through conversation space to find information that people have in common, and how we are guided by goals that allow us to find the data needed to know what to say next in a conversation
+* Importantly, these conversations in CANDOR are not guided by a specific task goal, which is different from conversations that aim to give directions, communicate specific information, etc.
+* A lot of communication theory is derived from research on guided conversations, which is different from a lot of the conversations we have in everyday life.
+* We're interested in examining topics in conversations because they allow us to examine some structure (i.e., introduce topic, discuss topic, close topic, introduce new topic) AND allow us to examine the content of what people are talking about
+* Annotations will allow us to examine how people are moving in topic space and whether or not they are seeking things they have in common. How quickly are they moving through topics? Do they move faster through topics for things they don't have in common? Do they use topics they find they have in common as a means to move to the next topic they expect to have in common?
+* This movement around topic space / finding things you "click" on with other people may play a role in establishing shared reality with your conversation partner. 
+
+### Annotations:
+* Nick's lab has started annotating a few CANDOR conversation transcripts
+* Annotators have noticed that it can be difficult to establish boundaries between a hierarchy of topics (larger topic vs subtopic) and hard to determine boundaries when conversations loop back to previous topics
+* Does a shift from broad to specific mean a topic change?
+* Creating topic labels organically, not from a pre-determined list
+* Annotators are working on the same transcripts, so we can see how consistent boundaries / labels of topics between the boundaries are
+* Trying to force multidimensional conversations into a flat structure will undoubtedly lead to differences in granularity between annotators and differences in the fuzziness of topic boundaries (do they drift? do they clearly end?)
+* What are the distributions of boundaries for each topic between annotators?
+* How can we plot the trajectories of individual conversations?
+* It's probably better to annotate at the fine-grain level - we can always go back and do a higher order clustering using these fine-grained topics (and it's much harder to go in the other direction)
+
+### Next Steps:
+* Using the annotations that Nick's team has done so far, examine the distribution of topic boundaries
+* Gather annotations into one centralized location (google drive folder?); save raw transcription data and annotations
+* Create a github repo to maintain version control and analysis scripts
+* Establish a workflow for annotators
+* Save annotation dataset using topic start time, topic label, topic time length
+* Agreement between annotators can be determined using density plots - highest peak of density plots across topic boundaries
+* Examine how long people spend in certain topics, and create a plot that could tell us when people move on quickly from topics. This could work in both directions - people could move on from a topic quickly when they don't find that "click" or they could not feel that click and then move on quickly
+* Inspect inter-rater reliability on topic labels and topic switches!
+* Helen starting to apply some of the hidden topic markov models that Claire sent to CANDOR conversation transcriptions
+
 ## 10/27/23
 **Project arm goal:** Explore to what extent features of unstructured conversations predict the experience of shared reality between conversation partners.
 
@@ -22,5 +57,3 @@
 * "Probing BERT’s priors with serial reproduction chains" - https://arxiv.org/pdf/2202.12226.pdf
 * "Bayesian Surprise Predicts Human Event Segmentation in Story Listening" - https://osf.io/preprints/psyarxiv/qd2ra/
 * "Entropy Rate Constancy in Text" - https://aclanthology.org/P02-1026.pdf
-
-## 11/03/23
