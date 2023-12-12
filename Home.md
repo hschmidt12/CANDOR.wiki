@@ -1,5 +1,38 @@
 # CANDOR Meeting Notes
 
+## 12/12/23
+**Meeting goals:** Check in about Qualtrics approach and summarize human annotation findings.
+
+### Discussion:
+* Helen discussed how Qualtrics "highlight text" questions can help scale human annotations (text chunks of conversation presented to participants and they can click on where topic changes occur)
+* Have text boxes that appear to enter topic labels (1-2 word topics) which also serve as attention checks
+* If no topic change point is indicated, enter topic label of the entire chunk of text
+* If a topic change point is indicated, enter topic label of text before change point and after change point (we can check consistency across text chunks as attention check too)
+
+### Next Steps:
+* See if Claire can concatenate files and "re-sentencize" based on punctuation and use this to remove backchannels ("backbiter" files)
+* Format text in Qualtrics to indicate who is talking (either have speakers in different colors and/or turns on different lines)
+* Send demo of Qualtrics survey (multiple forms) to candor channel for feedback
+# Schedule a CANDOR-specific update meeting
+
+## 12/07/23
+**Meeting goals:** Check in about hidden topic markov model (HTMM) on CANDOR data from Claire and talk about scaling human annotations.
+
+### Discussion:
+* Claire applied HTMM to CANDOR data to look at utterance-level classification of topics
+* 20 topics looked pretty good, and taking the quotient of the difference of a probability that a word appeared in a given topic vs. the average probability of the word appearing in all topics gave more idiosyncratic words in the resulting topics
+* phi refers to the probability of each word in each topic, and the quotient highlights words that only appear once or twice in one topic and never appear in another topic
+* the squared value of phi weights by actual probability in the topic, which might be a bit more useful
+* trying to run this again after excluding 50ish most common words (i.e., stop words esque) 
+* ultimately, we want the model to look as much like the human annotations as possible
+* maybe take a sliding window approach - take the most frequent word in each window and see what is most common to determine that window's topic
+* however, there's a statistical problem here - how can we do conversational topic modeling in a more nonparametric way given our unstructured conversations
+* it might be cool to run a classification approach - take information from human annotations to guide a embedding model or topic model and align the data points around "known" data points (machine translation)
+
+### Next Steps:
+* Helen going to investigate how to scale up human annotations using Qualtrics
+* Claire going to remove stop words from HTMM and try to get bigger chunks for classification
+
 ## 11/03/23
 **Meeting goal:** Talk about annotations that Nick's team has been working on, talk about some common questions with annotations, and create a plan for next steps.
 
