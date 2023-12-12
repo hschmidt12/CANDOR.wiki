@@ -3,6 +3,9 @@
 ## 12/12/23
 **Meeting goals:** Check in about Qualtrics approach and summarize human annotation findings.
 
+### Slides:
+* [Qualtrics demo](https://docs.google.com/presentation/d/1l6C7vLBxWBSMkX0qdfERPUoqEAgH09d-Awdsux62mms/edit#slide=id.p)
+
 ### Discussion:
 * Helen discussed how Qualtrics "highlight text" questions can help scale human annotations (text chunks of conversation presented to participants and they can click on where topic changes occur)
 * Have text boxes that appear to enter topic labels (1-2 word topics) which also serve as attention checks
