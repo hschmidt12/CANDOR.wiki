@@ -1,5 +1,22 @@
 # CANDOR Meeting Notes
 
+## 2/23/24
+**Meeting goals:** Check in about alternative UI and discuss next steps.
+
+### UI design slides:
+* [Slides](https://docs.google.com/presentation/d/1FjdT0PO8klV61DFPJojrfmGH6Ah9BxnhsHQNXXbhKa8/edit#slide=id.p)
+
+### Discussion: 
+* Moving over to a jsPsych-coded design to allow for more control in how we load conversations and save participant data
+* Include some instructions & practice example for what makes something a transition vs. not a transition
+* Looking to get turn-level topic boundaries, not word level
+* In the output data, we'd love to get the participant ID, trial number, conversation snipped ID (from CANDOR data), topic number and topic label, depending on what participant indicated
+* Goal is to align participant data with existing CANDOR data for analysis
+* Use up/down arrow to allow participants to move forward and backward in the conversation (scrolling, different pages, etc.)
+* When a turn is selected as a topic change, it would be great if it could "glow" and trigger text boxes for participant to indicate the topic before the change and after the change
+* Topic before change can serve as a good attention check to make sure topic labels are consistent across sections that participants determine in the conversation
+* In the data, we want to be consistent with how we group together the selected "change" turn; click the turn where a new topic starts and include it in the new topic when grouping later on
+
 ## 12/12/23
 **Meeting goals:** Check in about Qualtrics approach and summarize human annotation findings.
 
