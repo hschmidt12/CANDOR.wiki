@@ -1,5 +1,46 @@
 # CANDOR Meeting Notes
 
+## 8/14/24
+**Meeting goals:** Discuss annotation task on Empirica.
+
+### Changes to be made in the task:
+* Pre-fill the previous topic to what participants put in to keep the previous-current topic flow
+* We will pre-fill the first topic (i.e., start of chat) such that it is automatically provided as "previous topic" for the first topic that participants annotate
+* Fix speech bubbles to offset them, make it look more like iphone text bubbles
+* Give people examples of what good annotations look like and what bad annotations look like
+* We don't want people over-annotating
+
+### Analytic goals:
+* Train a model that annotates the boundaries between topics in conversation
+* More semantic overlap vs later in the conversation
+* The first quantitative time course we could look at involves all tags at second 1; look at pairwise similarity among all tags and do that second by second in the conversation
+* Look at a time series of variability in semantic similarity across pairs of conversations
+* Prediction: variability should go up as participants diverge in conversation topics, going off on their own distinct paths within the conversation, resulting in a bigger spread of topics
+* We also want to be able to predict topic switches, and we could use the length of the topic as a function of how much conversation partners agreed on it or as a function of the conversation content
+* Another goal is to look at what aspect guide conversational dynamics. Is it sentiment, similarity, or something else?
+* We want to explain what utility function speakers are using to make those decisions within a conversation
+* Are people using a computational model based on **foraging for information/commonality**, where they randomly select a topic and see if they have that topic in common? If they do, they might continue talking about it, but if they don't, that would prompt a topic switch.
+* OR are people using a computational model of **novelty** where they switch topics when the conversation gets too boring or predictable?
+* To examine this, we could look at surprisal in he window from the time a topic began to now. Prediction: People are more likely to switch topics when the surprisal is really low, keeping conversations fresh rather than the content of the topic. This model suggests that conversations are less about *content* and more about *predictive power*.
+* OR OR are people using a joint model that uses both foraging and novelty to make stronger inferences about their conversation partner? Are they sampling for high information to gain more information about what their partner is like, what preferences they have, etc.
+* This hierarchical representation of topics across different people may be better modeled by a joint model, where we can capture the coarse vs granular structure of topics across individuals.
+
+
+## 6/4/24
+**Meeting goals:** Discuss goals of CANDOR analysis.
+
+### Discussion:
+* Goal is to compare candor task data to existing topic models
+* Change point detection and vector analysis change points
+* Explore how conversations are moving around in topic space (by collecting human ratings, we can establish more of a "ground truth" in the topic space and compare existing topic models and scale up [i.e., DIRECTION 1])
+* Detect topic changes in conversation (this could be good for SCIL, computational linguistics journal, methods-heavy venue)
+* DIRECTION 2: use topic lengths as primary measure and bring in survey measures regarding how much people enjoyed the conversations; **can we predict those responses from the statistics of the topic trajectories / lengths** or based on **the similarity of the conversations**?
+* How similar are pairs of conversations to really distinct conversations? Do more distinctive conversation topics/trajectories lead to better conversations or relational response outcomes?
+* How satisfied are people with their conversations?
+* If we think of talking with strangers as a foraging problem, people may be trying to figure out what "clicks". Try one topic out and see if it clicks, if it doesn't, try something else, and repeat until a topic is found.
+* There could be a problem analytically if we nest topics within each other -- it might be harder to automate the structure of topics if they're nested, so do we want to impose more structure in how we ask people to do the annotations?
+* More structure in instructions from us to guide annotations
+
 ## 2/23/24
 **Meeting goals:** Check in about alternative UI and discuss next steps.
 
